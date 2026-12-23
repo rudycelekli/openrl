@@ -10,7 +10,7 @@ on:
       - "**/*.md"
       - ".github/workflows/site.yml"
   push:
-    branches: [main]
+    branches: [verification/cpu-batch-padding]
     paths-ignore:
       - "site/**"
       - "decks/**"
