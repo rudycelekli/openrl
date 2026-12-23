@@ -10,7 +10,7 @@ on:
       - "**/*.md"
       - ".github/workflows/site.yml"
   push:
-    branches: [main]
+    branches: [verification/metrics-finite-fallback]
     paths-ignore:
       - "site/**"
       - "decks/**"
