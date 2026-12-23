@@ -10,7 +10,7 @@ on:
       - "**/*.md"
       - ".github/workflows/site.yml"
   push:
-    branches: [main]
+    branches: [verification/cohere-logprob-scale]
     paths-ignore:
       - "site/**"
       - "decks/**"
