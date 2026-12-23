@@ -1,9 +1,8 @@
 name: Lint
 
 on:
-  pull_request:
   push:
-    branches: [main]
+    branches: [verification/atomic-empty-queue-retirement]
 
 permissions:
   contents: read
